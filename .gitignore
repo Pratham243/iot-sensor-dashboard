@@ -1,0 +1,10 @@
+# Virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Database
+database/sensor_data.db
+
+# VS Code
+.vscode/
